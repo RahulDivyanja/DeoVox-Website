@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "react-hot-toast";
+import { Analytics } from "@vercel/analytics/next";
 import WhatsAppButton from "@/src/components/WhatsAppButton";
 
 // Optional: Using Inter font for a clean, modern look
@@ -57,6 +58,7 @@ export default function RootLayout({
         {children}
         <Toaster position="top-right" containerClassName="react-hot-toast-container" toastOptions={{ duration: 4000 }} />
         <WhatsAppButton />
+        <Analytics />
       </body>
     </html>
   );
